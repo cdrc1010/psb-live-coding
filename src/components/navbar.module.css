@@ -1,0 +1,7 @@
+.navContainer li {
+  list-style-type: none;
+}
+
+.navContainer ul {
+  display: inline;
+}

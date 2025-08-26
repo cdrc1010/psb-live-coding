@@ -1,0 +1,16 @@
+.membersContainer {
+  padding: 20px;
+  font-size: 16px;
+}
+
+.membersContainer details {
+  margin: 10px;
+}
+
+.membersContainer p {
+  padding: 5px;
+}
+
+.member {
+  display: flex;
+}
